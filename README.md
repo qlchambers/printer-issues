@@ -4,13 +4,13 @@
 Tested on both USB and network printers in a lab environment.  
 
 
-## 🚩 What This Guide Is For
+## What This Guide Is For
 **Goal:** Help you identify why a printer isn’t printing or appearing correctly on Windows.  
 **Target audience:** Anyone learning IT support, helpdesk troubleshooting, or general desktop support.<br>
 **Estimated time:** 15–45 minutes (depending on the exact issue)
 
 
-## 📋 Common Symptoms
+## Common Symptoms
 - Printer shows as “Offline” or “Unavailable”  
 - Nothing prints, but jobs appear in the queue  
 - Print spooler keeps stopping  
@@ -19,14 +19,14 @@ Tested on both USB and network printers in a lab environment.
 - Printer suddenly disconnects from Wi-Fi or network
 
 
-## 🛠 Prerequisites
+## Prerequisites
 - Access to **Control Panel** or **Settings > Bluetooth & Devices > Printers & Scanners**  
 - Administrator rights  
 - If network printer: access to router or printer’s IP address  
 - Optional: latest printer driver from manufacturer’s website
 
 
-## 🔍 Quick Checklist
+## Quick Checklist
 1. Is the printer powered on and showing no error lights?  
 2. Are you connected via USB, Wi-Fi, or Ethernet?  
 3. Can you print from another device?  
@@ -34,7 +34,7 @@ Tested on both USB and network printers in a lab environment.
 5. Is the print spooler service running?
 
 
-## ✅ Fix Steps (Do these in order)
+## Fix Steps (Do these in order)
 
 ### 1 — Check Hardware & Connection
 - Make sure the printer is **on** and all cables are firmly connected.  
